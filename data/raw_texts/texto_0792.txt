@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Arthur Miguel Sousa
+CPF: 209.548.736-29
+RG: 734280166
+Data de nascimento: 04/11/2000
+Endereço: Aeroporto Carlos Eduardo Mendes, 124
+CEP: 43700-105
+Cidade: Duarte
+Email: ylopes@example.org
+Telefone: +55 31 4998-8608
+Celular: +55 (59) 9 8732 2418

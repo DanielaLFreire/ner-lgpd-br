@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Cauê Fogaça
+CPF: 287.140.536-08
+RG: 540687121
+Data de nascimento: 17/05/1987
+Endereço: Travessa Mirella Rios, 122
+CEP: 46399884
+Cidade: Rios
+Email: erickda-cunha@example.com
+Telefone: 11 1778 6801
+Celular: +55 81 9 2658 0503

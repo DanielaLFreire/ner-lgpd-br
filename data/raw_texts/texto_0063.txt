@@ -1,0 +1,4 @@
+Nome: Gustavo Alves
+CPF: 479.361.520-16
+Email: augustolopes@example.com
+Telefone: 84 5585-8388

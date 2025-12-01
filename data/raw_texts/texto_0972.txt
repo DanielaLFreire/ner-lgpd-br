@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Fernanda Martins
+CPF: 402.317.569-25
+RG: 378056426
+Data de nascimento: 30/08/1968
+Endereço: Avenida Ágatha Mendonça, 53
+CEP: 02471-730
+Cidade: Porto do Sul
+Email: zjesus@example.net
+Telefone: +55 11 7165 7808
+Celular: +55 (64) 9 4486-6529

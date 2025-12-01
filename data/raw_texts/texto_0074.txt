@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Isadora Martins
+CPF: 873.965.420-65
+RG: 613850245
+Data de nascimento: 21/12/1945
+Endereço: Colônia Maysa Cirino, 895
+CEP: 33458553
+Cidade: Vieira
+Email: stella70@example.com
+Telefone: (071) 1128 3259
+Celular: +55 (86) 95360-1565

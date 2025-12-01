@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Gael Santos
+CPF: 631.027.945-99
+RG: 431876502
+Data de nascimento: 22/08/1949
+Endereço: Parque de Vasconcelos, 94
+CEP: 34054-524
+Cidade: Araújo das Flores
+Email: limajade@example.com
+Telefone: +55 (011) 0406 6606
+Celular: +55 65 9 5234 9304

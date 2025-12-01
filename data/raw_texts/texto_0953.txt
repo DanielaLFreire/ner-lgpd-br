@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Srta. Ana Barros
+CPF: 580.762.439-47
+RG: 576130485
+Data de nascimento: 20/03/1994
+Endereço: Esplanada Maria Luiza Jesus, 55
+CEP: 71787178
+Cidade: Casa Grande
+Email: anthonyaparecida@example.org
+Telefone: +55 51 6608 0324
+Celular: +55 (12) 94708 7173

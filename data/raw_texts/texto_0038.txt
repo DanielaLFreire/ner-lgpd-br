@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dr. Pedro Henrique Cirino
+CPF: 210.365.897-30
+RG: 302574682
+Data de nascimento: 02/10/1966
+Endereço: Praia Letícia Castro, 29
+CEP: 92081684
+Cidade: Martins de Campos
+Email: leandro67@example.net
+Telefone: 84 3421-3180
+Celular: +55 (16) 97977 8451

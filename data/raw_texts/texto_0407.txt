@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Eduarda Cassiano
+CPF: 032.675.149-16
+RG: 643870155
+Data de nascimento: 14/10/1963
+Endereço: Vila Luna Caldeira, 9
+CEP: 35554-679
+Cidade: Mendonça de Garcia
+Email: ngoncalves@example.net
+Telefone: (071) 5650-7424
+Celular: +55 38 9 5044 2101

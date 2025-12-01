@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Rhavi Siqueira
+CPF: 405.298.317-32
+RG: 253764014
+Data de nascimento: 16/01/1955
+Endereço: Alameda Silveira, 49
+CEP: 42439982
+Cidade: Brito
+Email: camarajoao-gabriel@example.com
+Telefone: +55 (051) 1975-8106
+Celular: +55 (029) 97932 2767

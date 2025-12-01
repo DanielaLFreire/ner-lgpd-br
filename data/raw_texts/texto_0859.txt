@@ -1,0 +1,4 @@
+Nome: Bento Aparecida
+CPF: 384.612.970-40
+Email: lucas-gabrielazevedo@example.org
+Telefone: 81 6649 9872

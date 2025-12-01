@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Julia Marques
+CPF: 247.803.916-87
+RG: 316750827
+Data de nascimento: 08/09/1994
+Endereço: Estrada Samuel Oliveira, 88
+CEP: 93158606
+Cidade: Gonçalves
+Email: heloisalima@example.net
+Telefone: 61 0831-4599
+Celular: +55 (71) 97575 7788

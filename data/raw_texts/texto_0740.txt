@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Laura Pimenta
+CPF: 498.105.367-39
+RG: 346587013
+Data de nascimento: 02/08/1971
+Endereço: Estrada Pastor, 15
+CEP: 29075168
+Cidade: Pinto da Mata
+Email: lopesvitor-gabriel@example.net
+Telefone: 0800 762 4154
+Celular: +55 28 90486-6537

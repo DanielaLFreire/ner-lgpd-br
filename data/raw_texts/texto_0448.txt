@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Guilherme da Cunha
+CPF: 069.547.123-61
+RG: 861742539
+Data de nascimento: 30/06/1982
+Endereço: Recanto Lavínia da Cunha, 85
+CEP: 18695829
+Cidade: Abreu de da Luz
+Email: oliver30@example.net
+Telefone: +55 (084) 1541-9824
+Celular: +55 58 98237-1572

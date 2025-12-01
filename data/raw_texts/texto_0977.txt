@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Rael Araújo
+CPF: 074.826.513-90
+RG: 86157204X
+Data de nascimento: 09/01/1951
+Endereço: Jardim Pinto, 51
+CEP: 29070-363
+Cidade: Nascimento do Amparo
+Email: isadorarodrigues@example.net
+Telefone: (041) 2468 2746
+Celular: +55 14 9 2336-8156

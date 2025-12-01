@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Alexia Castro
+CPF: 597.031.864-75
+RG: 025316783
+Data de nascimento: 21/10/2007
+Endereço: Lagoa Cavalcante, 83
+CEP: 37966-716
+Cidade: Rocha
+Email: vargasluiza@example.org
+Telefone: (051) 7136 6911
+Celular: +55 92 9 9141 1997

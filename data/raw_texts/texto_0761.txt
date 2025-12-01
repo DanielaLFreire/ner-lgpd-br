@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: José Miguel Cardoso
+CPF: 256.840.973-83
+RG: 205761434
+Data de nascimento: 14/07/1970
+Endereço: Largo João Lucas Porto, 98
+CEP: 25636-878
+Cidade: da Cruz da Prata
+Email: francisco12@example.org
+Telefone: (011) 6310 0584
+Celular: +55 73 9 9846-1143

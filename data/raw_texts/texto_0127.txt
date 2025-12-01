@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Mariana Leão
+CPF: 810.746.259-94
+RG: 102358461
+Data de nascimento: 25/10/1971
+Endereço: Ladeira Maria Clara Pastor, 21
+CEP: 18513-782
+Cidade: Pastor
+Email: correiaraul@example.org
+Telefone: +55 84 0037 1397
+Celular: +55 (87) 97981-8172

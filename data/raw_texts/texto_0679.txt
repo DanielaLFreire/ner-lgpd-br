@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Léo Vieira
+CPF: 543.690.217-07
+RG: 138675028
+Data de nascimento: 14/03/2005
+Endereço: Praça de Siqueira, 9
+CEP: 88331-557
+Cidade: Cassiano
+Email: qferreira@example.com
+Telefone: (081) 4408 6686
+Celular: +55 (58) 98590-0774

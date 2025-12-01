@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Fernanda Ramos
+CPF: 172.094.653-16
+RG: 541768207
+Data de nascimento: 21/10/1962
+Endereço: Fazenda de Cunha, 17
+CEP: 25678781
+Cidade: Rocha do Norte
+Email: duarteemanuelly@example.net
+Telefone: +55 (084) 5282-5348
+Celular: +55 (81) 96886 2572

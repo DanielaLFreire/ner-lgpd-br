@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Caio Borges
+CPF: 729.651.034-06
+RG: 687514034
+Data de nascimento: 09/08/1994
+Endereço: Conjunto Cunha
+CEP: 41632-767
+Cidade: Casa Grande
+Email: liamlopes@example.net
+Telefone: 84 3823 6172
+Celular: +55 (54) 9 4589-5201

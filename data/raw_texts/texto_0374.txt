@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luiz Miguel Casa Grande
+CPF: 749.158.062-94
+RG: 623485072
+Data de nascimento: 03/05/1978
+Endereço: Travessa Brayan da Mota
+CEP: 72625678
+Cidade: da Conceição
+Email: matteo10@example.org
+Telefone: 71 8605-1158
+Celular: +55 (98) 98040-3367

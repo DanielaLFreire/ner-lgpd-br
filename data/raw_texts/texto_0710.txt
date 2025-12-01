@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Daniel Sá
+CPF: 504.791.368-66
+RG: 718342069
+Data de nascimento: 26/01/1976
+Endereço: Sítio Bella Barros, 838
+CEP: 61403-907
+Cidade: Fonseca das Pedras
+Email: mariafernandes@example.net
+Telefone: +55 (081) 5459 4335
+Celular: +55 (60) 9 1291 6575

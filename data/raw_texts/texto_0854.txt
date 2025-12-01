@@ -1,0 +1,4 @@
+Nome: Clara Santos
+CPF: 103.952.684-51
+Email: gteixeira@example.com
+Telefone: (081) 1038 4826

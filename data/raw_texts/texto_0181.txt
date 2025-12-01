@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Alexia Albuquerque
+CPF: 563.027.894-00
+RG: 83026145X
+Data de nascimento: 19/04/2001
+Endereço: Esplanada Emanuelly Vasconcelos, 911
+CEP: 30163252
+Cidade: Jesus
+Email: julianacavalcanti@example.net
+Telefone: 11 7933 3396
+Celular: +55 27 9 0415 1917

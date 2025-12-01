@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Camila Moura
+CPF: 305.916.724-99
+RG: 536718428
+Data de nascimento: 29/11/1987
+Endereço: Travessa Luiz Miguel Novaes, 961
+CEP: 95366-214
+Cidade: das Neves da Serra
+Email: barrosguilherme@example.com
+Telefone: +55 84 5485-6177
+Celular: +55 (015) 95649 4095

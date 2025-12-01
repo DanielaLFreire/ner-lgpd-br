@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Isis Teixeira
+CPF: 053.649.781-84
+RG: 314027865
+Data de nascimento: 24/04/1997
+Endereço: Residencial Machado, 931
+CEP: 01503379
+Cidade: das Neves
+Email: jda-rosa@example.org
+Telefone: 0300 563 8098
+Celular: +55 (065) 98182-6954

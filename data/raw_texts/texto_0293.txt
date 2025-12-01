@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Helena Araújo
+CPF: 350.912.647-52
+RG: 257304162
+Data de nascimento: 10/05/1970
+Endereço: Estação Carlos Eduardo Casa Grande, 70
+CEP: 02460-147
+Cidade: Fernandes do Norte
+Email: mirellaguerra@example.net
+Telefone: +55 31 3354-3568
+Celular: +55 (42) 9 9195 9349

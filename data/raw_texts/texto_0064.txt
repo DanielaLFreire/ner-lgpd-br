@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luigi Costa
+CPF: 527.306.481-35
+RG: 31807462X
+Data de nascimento: 10/03/1957
+Endereço: Viaduto de da Rocha, 73
+CEP: 51127-527
+Cidade: Vargas de Goiás
+Email: carolina63@example.com
+Telefone: +55 21 8493-4550
+Celular: +55 (00) 91531-9803

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Juan Moreira
+CPF: 596.043.721-06
+RG: 18450627X
+Data de nascimento: 22/04/1989
+Endereço: Conjunto Aparecida, 88
+CEP: 05138346
+Cidade: Rodrigues Verde
+Email: flima@example.com
+Telefone: (031) 7361 0980
+Celular: +55 24 98653-8491

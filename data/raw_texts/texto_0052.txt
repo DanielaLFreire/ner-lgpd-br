@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Lucca Sampaio
+CPF: 015.987.263-40
+RG: 068514736
+Data de nascimento: 21/07/1982
+Endereço: Rodovia de Santos, 385
+CEP: 94535083
+Cidade: Rocha
+Email: ana-carolinada-mota@example.com
+Telefone: (071) 5220-6805
+Celular: +55 53 94080-3189

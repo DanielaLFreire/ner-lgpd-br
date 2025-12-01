@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Marina Leão
+CPF: 809.261.475-01
+RG: 342078653
+Data de nascimento: 21/11/1951
+Endereço: Quadra de Fernandes, 150
+CEP: 63096-334
+Cidade: Moraes da Serra
+Email: tsampaio@example.com
+Telefone: (061) 6389 4179
+Celular: +55 (33) 92766 4905

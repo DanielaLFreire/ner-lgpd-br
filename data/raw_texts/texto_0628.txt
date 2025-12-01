@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Caleb Borges
+CPF: 856.931.720-40
+RG: 285046317
+Data de nascimento: 23/05/1953
+Endereço: Praça de Fogaça, 74
+CEP: 14010717
+Cidade: Aragão
+Email: antony61@example.net
+Telefone: 31 6780-6038
+Celular: +55 53 9 9530-8751

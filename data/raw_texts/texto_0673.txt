@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Mariane Cassiano
+CPF: 073.629.841-03
+RG: 250784166
+Data de nascimento: 02/01/1963
+Endereço: Alameda Souza
+CEP: 51445-131
+Cidade: Nogueira Verde
+Email: yuripires@example.org
+Telefone: 51 6592 0953
+Celular: +55 11 94447-9395

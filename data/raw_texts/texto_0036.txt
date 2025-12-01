@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Caio Cunha
+CPF: 301.476.829-40
+RG: 742103651
+Data de nascimento: 11/04/1965
+Endereço: Trecho Camargo, 49
+CEP: 21518967
+Cidade: Fonseca da Mata
+Email: luiza61@example.net
+Telefone: 81 0649-3999
+Celular: +55 (36) 96483 7461

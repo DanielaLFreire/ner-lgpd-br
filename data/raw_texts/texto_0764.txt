@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ísis Campos
+CPF: 170.362.589-77
+RG: 607285412
+Data de nascimento: 03/10/1950
+Endereço: Distrito da Paz, 9
+CEP: 19007-408
+Cidade: Rezende das Pedras
+Email: carolinasouza@example.org
+Telefone: +55 41 9437 4938
+Celular: +55 64 93717 2101

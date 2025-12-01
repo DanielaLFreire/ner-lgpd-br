@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Daniela Peixoto
+CPF: 857.134.960-66
+RG: 320461853
+Data de nascimento: 21/09/1974
+Endereço: Praça de da Cruz, 8
+CEP: 31544-210
+Cidade: Viana
+Email: stellacavalcante@example.org
+Telefone: +55 (041) 7783 8978
+Celular: +55 (51) 9 2589 0504

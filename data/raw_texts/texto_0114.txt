@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dra. Cecilia Rezende
+CPF: 467.183.095-75
+RG: 861530421
+Data de nascimento: 27/10/2007
+Endereço: Favela de Novaes, 13
+CEP: 85746-910
+Cidade: Sales
+Email: valentim61@example.com
+Telefone: 0800-000-1793
+Celular: +55 (090) 95164 1141

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Cauê Campos
+CPF: 704.625.983-65
+RG: 760845128
+Data de nascimento: 21/08/1987
+Endereço: Avenida de Casa Grande, 229
+CEP: 31475-140
+Cidade: Aragão Alegre
+Email: anthony-gabrielrios@example.com
+Telefone: (051) 8207-4966
+Celular: +55 (054) 92000 1744

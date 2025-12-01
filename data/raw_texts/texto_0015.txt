@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Isabel Novaes
+CPF: 048.513.792-50
+RG: 03715462X
+Data de nascimento: 09/03/1994
+Endereço: Lago de Sampaio, 15
+CEP: 70165408
+Cidade: Monteiro
+Email: levi32@example.com
+Telefone: +55 71 3116-3939
+Celular: +55 (20) 9 5531-6228

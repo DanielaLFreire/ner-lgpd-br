@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sarah da Paz
+CPF: 159.680.273-12
+RG: 652831072
+Data de nascimento: 27/10/1989
+Endereço: Ladeira de Cardoso, 756
+CEP: 38378910
+Cidade: Casa Grande do Sul
+Email: mathiascasa-grande@example.org
+Telefone: +55 81 6609 1051
+Celular: +55 (53) 92619 8012

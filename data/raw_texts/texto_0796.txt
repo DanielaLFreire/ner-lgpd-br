@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Antony Cardoso
+CPF: 103.528.694-70
+RG: 312586048
+Data de nascimento: 14/01/1957
+Endereço: Praça Almeida, 343
+CEP: 36389969
+Cidade: Almeida
+Email: cassianohadassa@example.org
+Telefone: +55 21 2257 8914
+Celular: +55 31 93839-3627

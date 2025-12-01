@@ -1,0 +1,4 @@
+Nome: Marcelo Freitas
+CPF: 754.309.182-88
+Email: lribeiro@example.org
+Telefone: 81 3639-2764

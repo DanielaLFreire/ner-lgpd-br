@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sra. Isabela Araújo
+CPF: 972.063.845-10
+RG: 374615822
+Data de nascimento: 26/10/1991
+Endereço: Trevo Cavalcanti, 42
+CEP: 96720-173
+Cidade: da Rosa
+Email: leonardo81@example.com
+Telefone: 61 7942 7043
+Celular: +55 (099) 96641 6139

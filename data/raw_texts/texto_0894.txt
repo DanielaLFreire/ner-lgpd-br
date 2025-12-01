@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Laura Gomes
+CPF: 892.143.650-24
+RG: 724601351
+Data de nascimento: 26/12/1987
+Endereço: Vale Gabriel das Neves, 7
+CEP: 53731837
+Cidade: Sales dos Dourados
+Email: xleao@example.org
+Telefone: +55 (041) 5239-3348
+Celular: +55 (067) 93519 2376

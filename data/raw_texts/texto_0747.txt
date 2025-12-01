@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Joaquim Silva
+CPF: 647.513.082-62
+RG: 210384761
+Data de nascimento: 22/08/2006
+Endereço: Residencial de Pacheco, 24
+CEP: 32493-179
+Cidade: Martins das Flores
+Email: valentimaraujo@example.org
+Telefone: +55 (084) 1904-5849
+Celular: +55 (071) 99024 2620

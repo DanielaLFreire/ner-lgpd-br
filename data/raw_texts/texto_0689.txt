@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sra. Maysa Campos
+CPF: 781.690.453-39
+RG: 563210849
+Data de nascimento: 04/08/1967
+Endereço: Morro de Mendes
+CEP: 00270104
+Cidade: Borges de Minas
+Email: arthur-miguel15@example.net
+Telefone: +55 (084) 3226-9888
+Celular: +55 (37) 90762-6132

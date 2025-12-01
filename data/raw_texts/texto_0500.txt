@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Cauê Santos
+CPF: 824.751.039-14
+RG: 40182763X
+Data de nascimento: 22/08/2005
+Endereço: Conjunto Costa, 43
+CEP: 82290-676
+Cidade: Rodrigues de Minas
+Email: vargaslucas@example.net
+Telefone: (031) 2111 2348
+Celular: +55 (10) 9 0233 0119

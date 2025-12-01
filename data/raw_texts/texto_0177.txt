@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: José Aparecida
+CPF: 680.743.521-53
+RG: 70368145X
+Data de nascimento: 07/09/2007
+Endereço: Passarela Leão, 18
+CEP: 96925563
+Cidade: Leão
+Email: lavinianovaes@example.org
+Telefone: +55 (011) 6669 5567
+Celular: +55 (32) 97921 6570

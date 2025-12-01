@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Augusto Sousa
+CPF: 524.178.369-55
+RG: 158403629
+Data de nascimento: 12/08/1953
+Endereço: Distrito Maria Isis Duarte, 4
+CEP: 51819-066
+Cidade: Alves
+Email: maria-liz25@example.com
+Telefone: +55 (051) 3209-7614
+Celular: +55 (47) 9 7744 1903

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Júlia Rezende
+CPF: 247.301.986-03
+RG: 270356848
+Data de nascimento: 16/04/1952
+Endereço: Quadra da Paz, 5
+CEP: 27533-238
+Cidade: da Mota Alegre
+Email: zabreu@example.net
+Telefone: (051) 6860 9086
+Celular: +55 58 99557 5544

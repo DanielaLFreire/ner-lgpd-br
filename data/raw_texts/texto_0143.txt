@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luna Freitas
+CPF: 378.925.640-47
+RG: 183527604
+Data de nascimento: 15/04/2001
+Endereço: Feira Daniela Novaes, 9
+CEP: 23306-137
+Cidade: Cirino
+Email: carlos-eduardocamargo@example.net
+Telefone: 71 7449-5935
+Celular: +55 (017) 95798-1249

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Clara Nunes
+CPF: 782.136.450-90
+RG: 710352840
+Data de nascimento: 06/02/1958
+Endereço: Morro Emilly da Cruz
+CEP: 30818-039
+Cidade: Brito da Serra
+Email: vda-paz@example.org
+Telefone: (031) 7028 1916
+Celular: +55 (54) 9 1812-9309

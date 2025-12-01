@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Cecília Lopes
+CPF: 271.309.465-80
+RG: 064758138
+Data de nascimento: 30/10/1958
+Endereço: Praia Alícia Castro, 24
+CEP: 23395-806
+Cidade: Montenegro Alegre
+Email: piresemanuel@example.org
+Telefone: 61 8328 2421
+Celular: +55 (74) 9 4284 6560

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Felipe Rodrigues
+CPF: 531.684.709-10
+RG: 142876033
+Data de nascimento: 22/06/1965
+Endereço: Quadra Paulo Siqueira, 83
+CEP: 93437-913
+Cidade: Cirino dos Dourados
+Email: salesgustavo-henrique@example.net
+Telefone: 0900-869-4147
+Celular: +55 97 97706-3548

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luna Almeida
+CPF: 753.619.480-39
+RG: 65378210X
+Data de nascimento: 05/07/1998
+Endereço: Via de da Mata, 867
+CEP: 98240-878
+Cidade: Nogueira Alegre
+Email: leonardo13@example.com
+Telefone: +55 31 4513 5363
+Celular: +55 81 9 0126 9170

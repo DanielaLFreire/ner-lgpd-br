@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Bruno Cardoso
+CPF: 701.459.268-85
+RG: 781640520
+Data de nascimento: 14/12/1994
+Endereço: Fazenda Vitor Vargas, 3
+CEP: 23208-345
+Cidade: Sá da Serra
+Email: salesguilherme@example.com
+Telefone: (071) 1705-6237
+Celular: +55 44 98012 3239

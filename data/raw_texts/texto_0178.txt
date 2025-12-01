@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dr. José Aragão
+CPF: 240.817.963-78
+RG: 701523463
+Data de nascimento: 27/12/1993
+Endereço: Ladeira Melo, 95
+CEP: 70417-686
+Cidade: Santos
+Email: bvieira@example.net
+Telefone: +55 11 2192-7880
+Celular: +55 (073) 90376-8693

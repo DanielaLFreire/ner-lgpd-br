@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Valentina Sá
+CPF: 310.896.724-03
+RG: 684702137
+Data de nascimento: 31/01/1955
+Endereço: Trecho Viana, 716
+CEP: 75567470
+Cidade: Carvalho do Norte
+Email: silveirapietra@example.org
+Telefone: +55 21 5257-8454
+Celular: +55 98 9 1375-3069

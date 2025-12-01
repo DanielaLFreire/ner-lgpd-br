@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Pedro Henrique Monteiro
+CPF: 063.859.417-01
+RG: 462135780
+Data de nascimento: 16/02/1949
+Endereço: Trecho Ravi Lucca Pires, 36
+CEP: 54827-769
+Cidade: Duarte Alegre
+Email: da-rochasamuel@example.org
+Telefone: (084) 9376 1047
+Celular: +55 77 91404 5694

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Davi Miguel Moura
+CPF: 407.219.365-80
+RG: 237416803
+Data de nascimento: 22/05/1945
+Endereço: Lagoa Cardoso, 4
+CEP: 24026337
+Cidade: Rocha
+Email: dmoreira@example.com
+Telefone: +55 (011) 4689-5867
+Celular: +55 86 9 0481-1094

@@ -1,0 +1,4 @@
+Nome: Maria Clara Vargas
+CPF: 358.079.614-39
+Email: ggarcia@example.org
+Telefone: (041) 5564-7770

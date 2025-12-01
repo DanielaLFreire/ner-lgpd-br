@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: João Felipe Rezende
+CPF: 643.582.017-17
+RG: 206841577
+Data de nascimento: 04/09/2000
+Endereço: Praia Gomes, 76
+CEP: 40342-807
+Cidade: Cirino dos Dourados
+Email: pedroda-luz@example.org
+Telefone: 31 7209-5208
+Celular: +55 (09) 9 9347-3780

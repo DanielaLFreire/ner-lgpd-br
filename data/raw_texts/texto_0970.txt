@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Miguel Nunes
+CPF: 401.579.628-49
+RG: 45270831X
+Data de nascimento: 19/03/1972
+Endereço: Parque Lívia da Conceição, 514
+CEP: 52247511
+Cidade: Gonçalves dos Dourados
+Email: das-nevesclara@example.com
+Telefone: (051) 1685-9871
+Celular: +55 87 94664-4874

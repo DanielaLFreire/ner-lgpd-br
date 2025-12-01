@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Kamilly Teixeira
+CPF: 521.487.369-73
+RG: 270631483
+Data de nascimento: 07/02/2001
+Endereço: Estrada Maria Sophia Vargas, 39
+CEP: 19544047
+Cidade: Cavalcanti
+Email: maria-flor07@example.net
+Telefone: +55 (061) 5089-2139
+Celular: +55 (059) 95036 6302

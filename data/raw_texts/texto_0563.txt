@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Guilherme Moura
+CPF: 158.072.946-02
+RG: 342876107
+Data de nascimento: 08/11/1985
+Endereço: Vale de Barros, 58
+CEP: 28326-626
+Cidade: Costela
+Email: isabel73@example.net
+Telefone: +55 61 4152 3343
+Celular: +55 07 97902 8745

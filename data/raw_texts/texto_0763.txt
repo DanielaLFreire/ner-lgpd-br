@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ayla Vasconcelos
+CPF: 127.354.869-82
+RG: 563704287
+Data de nascimento: 14/08/1975
+Endereço: Feira de Pires, 75
+CEP: 14449-510
+Cidade: Rocha
+Email: catarinamartins@example.net
+Telefone: 11 8520 8647
+Celular: +55 47 99112-1011

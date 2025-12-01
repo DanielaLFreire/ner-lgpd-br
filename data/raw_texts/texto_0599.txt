@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Calebe da Costa
+CPF: 652.910.873-40
+RG: 856317421
+Data de nascimento: 01/07/1979
+Endereço: Esplanada Ryan Viana, 97
+CEP: 07632-501
+Cidade: Campos do Oeste
+Email: juliacampos@example.net
+Telefone: +55 (081) 0091-1809
+Celular: +55 (30) 91508-1212

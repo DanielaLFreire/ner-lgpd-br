@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Vitor Hugo da Rosa
+CPF: 249.876.510-76
+RG: 571062842
+Data de nascimento: 01/03/1993
+Endereço: Pátio Maria Eduarda Cavalcante, 17
+CEP: 81898878
+Cidade: Vargas
+Email: theodoro58@example.net
+Telefone: 0800 005 6698
+Celular: +55 (71) 9 0710 7744

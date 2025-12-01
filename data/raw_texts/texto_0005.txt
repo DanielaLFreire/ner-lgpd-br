@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Thiago Vargas
+CPF: 650.213.987-68
+RG: 504371289
+Data de nascimento: 20/01/1995
+Endereço: Estação Davi Garcia, 973
+CEP: 37663-681
+Cidade: Oliveira Paulista
+Email: luanlima@example.com
+Telefone: +55 21 0368 1201
+Celular: +55 81 90471-7014

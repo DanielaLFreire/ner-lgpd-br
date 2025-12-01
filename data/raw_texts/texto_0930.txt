@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Mirella Rios
+CPF: 680.137.249-13
+RG: 712684050
+Data de nascimento: 17/12/1965
+Endereço: Rodovia de da Mata, 672
+CEP: 64761303
+Cidade: Fonseca Paulista
+Email: manuella35@example.net
+Telefone: +55 41 8576-5747
+Celular: +55 (16) 94514 7534

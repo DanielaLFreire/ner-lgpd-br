@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Enrico Moura
+CPF: 956.074.238-83
+RG: 357624804
+Data de nascimento: 02/07/2006
+Endereço: Colônia de Correia
+CEP: 46123-694
+Cidade: Caldeira
+Email: rduarte@example.org
+Telefone: +55 (084) 5895 5076
+Celular: +55 07 97263-5635

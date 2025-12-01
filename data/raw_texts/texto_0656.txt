@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Caroline Peixoto
+CPF: 908.537.216-02
+RG: 143082759
+Data de nascimento: 15/01/1965
+Endereço: Praça Pimenta, 794
+CEP: 42695-063
+Cidade: Ferreira
+Email: rvargas@example.org
+Telefone: (041) 5767 8882
+Celular: +55 (58) 95538 3614

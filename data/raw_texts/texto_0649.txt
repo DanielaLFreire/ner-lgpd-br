@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Liz Leão
+CPF: 613.529.407-52
+RG: 527163405
+Data de nascimento: 21/08/1999
+Endereço: Viela de Aragão, 75
+CEP: 65841495
+Cidade: da Paz
+Email: luiz-fernando60@example.org
+Telefone: +55 61 0127-1445
+Celular: +55 (039) 92651 0603

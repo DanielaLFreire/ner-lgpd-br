@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Evelyn Souza
+CPF: 732.986.150-21
+RG: 671240833
+Data de nascimento: 23/10/1997
+Endereço: Lago de Costa, 97
+CEP: 59979-685
+Cidade: Nascimento de Albuquerque
+Email: julia44@example.com
+Telefone: +55 (071) 8692 6340
+Celular: +55 20 98726-0832

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Gabriel da Rosa
+CPF: 591.032.746-16
+RG: 534168024
+Data de nascimento: 24/06/1974
+Endereço: Via Benjamin Correia, 416
+CEP: 68250264
+Cidade: Vasconcelos
+Email: andradebella@example.com
+Telefone: +55 (041) 1463 2905
+Celular: +55 (026) 91037 8750

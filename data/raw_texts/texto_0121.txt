@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Pedro Henrique Rezende
+CPF: 327.159.860-68
+RG: 358640726
+Data de nascimento: 03/12/1945
+Endereço: Viaduto Benjamim Câmara, 78
+CEP: 48557523
+Cidade: Fonseca
+Email: juan80@example.org
+Telefone: 11 5304 7844
+Celular: +55 (97) 9 6463-1611

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dra. Stella Cavalcante
+CPF: 432.178.509-04
+RG: 748602537
+Data de nascimento: 21/11/1962
+Endereço: Campo Araújo, 86
+CEP: 56828-841
+Cidade: Castro de da Rocha
+Email: nunesbenicio@example.org
+Telefone: +55 61 2711-8900
+Celular: +55 (044) 95689-7420

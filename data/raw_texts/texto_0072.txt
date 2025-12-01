@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Rhavi Sales
+CPF: 908.143.526-42
+RG: 431762089
+Data de nascimento: 11/07/1952
+Endereço: Praça de Pacheco, 96
+CEP: 92572539
+Cidade: das Neves
+Email: aylladuarte@example.com
+Telefone: 41 6970-3429
+Celular: +55 (051) 96571 0821

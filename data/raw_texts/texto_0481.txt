@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Gabrielly Nunes
+CPF: 420.896.537-10
+RG: 076243588
+Data de nascimento: 09/12/2002
+Endereço: Rua Mariana Brito, 19
+CEP: 51118507
+Cidade: Rocha
+Email: garciaemanuel@example.com
+Telefone: +55 (041) 4450-3223
+Celular: +55 (82) 94802-7464

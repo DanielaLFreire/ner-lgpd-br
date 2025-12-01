@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sra. Alícia Aparecida
+CPF: 423.509.871-32
+RG: 261035848
+Data de nascimento: 02/04/2000
+Endereço: Pátio Lavínia Sousa, 16
+CEP: 54758-848
+Cidade: Machado da Mata
+Email: pintomaria-vitoria@example.org
+Telefone: (081) 8609-4645
+Celular: +55 50 9 6395 9074

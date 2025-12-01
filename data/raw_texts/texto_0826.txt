@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Anthony Teixeira
+CPF: 739.602.148-04
+RG: 37820516X
+Data de nascimento: 09/12/1991
+Endereço: Sítio Igor Pacheco, 3
+CEP: 82153664
+Cidade: Araújo Alegre
+Email: ymendes@example.org
+Telefone: +55 11 3579 2596
+Celular: +55 (075) 92582 9455

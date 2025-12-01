@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luiz Henrique Gonçalves
+CPF: 105.724.368-07
+RG: 628534176
+Data de nascimento: 20/06/1979
+Endereço: Fazenda da Luz, 19
+CEP: 62802417
+Cidade: Costa
+Email: elisa34@example.net
+Telefone: +55 11 2221 1681
+Celular: +55 (70) 95398 8707

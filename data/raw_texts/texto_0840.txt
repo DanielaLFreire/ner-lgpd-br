@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luiz Miguel da Cunha
+CPF: 570.314.268-71
+RG: 45320871X
+Data de nascimento: 18/11/1967
+Endereço: Sítio Oliveira, 195
+CEP: 24417-415
+Cidade: Vargas das Pedras
+Email: marquesdanilo@example.com
+Telefone: (081) 4284-1882
+Celular: +55 31 9 9919 3194

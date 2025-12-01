@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Olivia Barros
+CPF: 865.921.304-15
+RG: 702541680
+Data de nascimento: 21/10/1958
+Endereço: Viela Bento Farias
+CEP: 20137-535
+Cidade: Sales
+Email: dnovais@example.org
+Telefone: (051) 0486 0361
+Celular: +55 (33) 92238 8557

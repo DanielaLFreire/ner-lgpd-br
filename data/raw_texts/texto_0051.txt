@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Arthur Miguel Cirino
+CPF: 127.643.809-50
+RG: 401273568
+Data de nascimento: 22/01/2000
+Endereço: Residencial de Casa Grande, 6
+CEP: 84316431
+Cidade: Gomes
+Email: qoliveira@example.com
+Telefone: 0800 482 4451
+Celular: +55 (09) 97640 6433

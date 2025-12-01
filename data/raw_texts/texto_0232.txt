@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Miguel Moreira
+CPF: 130.296.874-22
+RG: 748352168
+Data de nascimento: 23/10/2004
+Endereço: Morro de Leão, 766
+CEP: 59827477
+Cidade: Pinto do Galho
+Email: jose48@example.net
+Telefone: +55 61 9557 7126
+Celular: +55 (51) 90449-9755

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Juan Pinto
+CPF: 597.046.823-10
+RG: 285071361
+Data de nascimento: 10/05/1975
+Endereço: Parque de Nascimento, 89
+CEP: 98882-543
+Cidade: da Rosa de Goiás
+Email: duartejoao-pedro@example.org
+Telefone: +55 84 1781 7752
+Celular: +55 (62) 90299-3664

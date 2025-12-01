@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Fernando Leão
+CPF: 912.705.638-40
+RG: 582607310
+Data de nascimento: 11/09/1975
+Endereço: Travessa de Araújo
+CEP: 02154804
+Cidade: Novais do Campo
+Email: ravi-luccadas-neves@example.com
+Telefone: 11 2419-7321
+Celular: +55 95 93175-1754

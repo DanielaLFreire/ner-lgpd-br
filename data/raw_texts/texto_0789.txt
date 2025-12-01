@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Alexandre Mendonça
+CPF: 697.483.210-96
+RG: 483207561
+Data de nascimento: 01/11/1970
+Endereço: Viela Diego Pacheco, 63
+CEP: 85638-336
+Cidade: Silveira de Azevedo
+Email: yan26@example.net
+Telefone: +55 41 9494 7328
+Celular: +55 96 92261-0364

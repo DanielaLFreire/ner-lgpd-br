@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ravi Lucca da Rosa
+CPF: 124.879.605-58
+RG: 621074858
+Data de nascimento: 03/07/1961
+Endereço: Recanto de Fonseca, 73
+CEP: 36405857
+Cidade: Aparecida do Sul
+Email: grezende@example.net
+Telefone: 0500 490 3770
+Celular: +55 (48) 94972-9787

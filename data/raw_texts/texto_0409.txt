@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Anthony Gabriel Alves
+CPF: 250.139.486-06
+RG: 786530121
+Data de nascimento: 11/12/1978
+Endereço: Sítio Maysa Silveira
+CEP: 70940-599
+Cidade: Silveira
+Email: lrezende@example.org
+Telefone: 0800 516 9339
+Celular: +55 (81) 99423 4744

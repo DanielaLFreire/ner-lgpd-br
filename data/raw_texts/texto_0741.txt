@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Antony Vargas
+CPF: 023.645.179-07
+RG: 861432058
+Data de nascimento: 06/05/1972
+Endereço: Área Théo Sá, 863
+CEP: 22574-476
+Cidade: Sampaio do Campo
+Email: valentimda-rosa@example.com
+Telefone: 0300 534 9296
+Celular: +55 (81) 9 9273-5602

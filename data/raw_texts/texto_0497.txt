@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Caio Montenegro
+CPF: 286.140.537-62
+RG: 402681575
+Data de nascimento: 04/02/1986
+Endereço: Favela Sá, 43
+CEP: 34474-581
+Cidade: Aragão da Praia
+Email: mendoncamurilo@example.org
+Telefone: 0300-584-5663
+Celular: +55 (78) 94097-3980

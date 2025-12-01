@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Sophia Souza
+CPF: 189.047.236-04
+RG: 134207658
+Data de nascimento: 29/12/2004
+Endereço: Trecho Ágatha da Conceição, 780
+CEP: 57826289
+Cidade: Casa Grande de Melo
+Email: xporto@example.net
+Telefone: +55 51 2112 2805
+Celular: +55 (021) 96566-4855

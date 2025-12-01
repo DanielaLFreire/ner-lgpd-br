@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: João Vitor da Paz
+CPF: 804.723.965-10
+RG: 851674033
+Data de nascimento: 28/05/1978
+Endereço: Feira de Barbosa, 36
+CEP: 40142528
+Cidade: Casa Grande das Flores
+Email: joao-vitorda-paz@example.com
+Telefone: (071) 1894 7152
+Celular: +55 (10) 96602 9901

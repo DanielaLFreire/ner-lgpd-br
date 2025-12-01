@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Danilo Costa
+CPF: 069.814.325-60
+RG: 267481056
+Data de nascimento: 06/09/1979
+Endereço: Pátio Caleb Casa Grande, 29
+CEP: 09792-748
+Cidade: Melo
+Email: almeidajose-miguel@example.org
+Telefone: +55 (051) 1466-1648
+Celular: +55 (61) 9 2915-6749

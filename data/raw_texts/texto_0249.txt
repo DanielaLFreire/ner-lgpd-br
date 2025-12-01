@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Diogo Siqueira
+CPF: 712.085.946-30
+RG: 421073561
+Data de nascimento: 17/02/1952
+Endereço: Trecho José Martins, 56
+CEP: 33643862
+Cidade: Pinto dos Dourados
+Email: eloada-luz@example.com
+Telefone: 61 7399-2165
+Celular: +55 (050) 91640 2642

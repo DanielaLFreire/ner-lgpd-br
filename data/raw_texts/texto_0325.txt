@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Raul Pacheco
+CPF: 549.213.806-51
+RG: 651084726
+Data de nascimento: 05/07/1987
+Endereço: Trecho Eduarda Novaes, 41
+CEP: 34030139
+Cidade: Dias das Pedras
+Email: alima@example.net
+Telefone: (011) 9406-5653
+Celular: +55 (058) 98632 0309

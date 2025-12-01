@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ravi Lucca Monteiro
+CPF: 098.146.752-02
+RG: 243501675
+Data de nascimento: 28/12/1975
+Endereço: Condomínio Clara da Cruz, 5
+CEP: 17769370
+Cidade: Pinto do Oeste
+Email: luiz-miguel21@example.org
+Telefone: (051) 8959-0469
+Celular: +55 55 9 4265-1390

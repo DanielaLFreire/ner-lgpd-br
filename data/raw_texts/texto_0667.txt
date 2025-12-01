@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Aurora Silveira
+CPF: 165.984.073-20
+RG: 506231483
+Data de nascimento: 22/11/1951
+Endereço: Passarela Maria Eduarda Leão, 54
+CEP: 96848-217
+Cidade: Ferreira
+Email: rezendeamanda@example.com
+Telefone: 51 7381 2098
+Celular: +55 (85) 9 9868 0250

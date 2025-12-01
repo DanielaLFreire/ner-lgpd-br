@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dra. Aurora Novaes
+CPF: 621.587.403-53
+RG: 658042713
+Data de nascimento: 22/07/1973
+Endereço: Ladeira Pimenta, 53
+CEP: 58865691
+Cidade: Fonseca do Sul
+Email: yborges@example.com
+Telefone: +55 84 5291 1944
+Celular: +55 23 97271-6967

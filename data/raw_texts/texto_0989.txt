@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Kamilly Barbosa
+CPF: 508.637.924-56
+RG: 058467312
+Data de nascimento: 11/12/1965
+Endereço: Aeroporto Valentina Borges, 2
+CEP: 81362899
+Cidade: Alves do Amparo
+Email: daniel86@example.net
+Telefone: (051) 3093 7656
+Celular: +55 (52) 90163-0521

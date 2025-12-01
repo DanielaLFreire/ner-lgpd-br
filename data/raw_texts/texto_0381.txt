@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Alice Teixeira
+CPF: 951.860.473-84
+RG: 756041831
+Data de nascimento: 05/11/1991
+Endereço: Rodovia Novais, 2
+CEP: 74604-274
+Cidade: Rocha de Nunes
+Email: zsouza@example.net
+Telefone: +55 81 6013-7875
+Celular: +55 10 92772-3569

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Arthur Miguel Silva
+CPF: 965.071.328-02
+RG: 430182673
+Data de nascimento: 19/04/1992
+Endereço: Quadra Cardoso
+CEP: 12158151
+Cidade: Costela do Galho
+Email: dsilveira@example.org
+Telefone: (041) 8363-3542
+Celular: +55 (63) 9 4209-4566

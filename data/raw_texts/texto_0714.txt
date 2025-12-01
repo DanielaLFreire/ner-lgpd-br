@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Mariah Viana
+CPF: 156.302.984-70
+RG: 168250731
+Data de nascimento: 26/02/2005
+Endereço: Fazenda Lorenzo Pimenta, 299
+CEP: 42208027
+Cidade: Freitas
+Email: enzolima@example.com
+Telefone: +55 (041) 4017 6028
+Celular: +55 (097) 99532-3680

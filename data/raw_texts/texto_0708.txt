@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Breno Garcia
+CPF: 846.023.715-07
+RG: 872640358
+Data de nascimento: 26/06/1950
+Endereço: Esplanada Costa, 43
+CEP: 00391445
+Cidade: Rodrigues das Pedras
+Email: tnovaes@example.com
+Telefone: +55 (041) 1463 1342
+Celular: +55 55 91211-1714

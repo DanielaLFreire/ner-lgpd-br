@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Elisa Cavalcanti
+CPF: 419.625.037-80
+RG: 438720167
+Data de nascimento: 29/08/1981
+Endereço: Aeroporto Rios, 5
+CEP: 67401-915
+Cidade: Pires
+Email: antonella05@example.org
+Telefone: 0300-227-3283
+Celular: +55 (44) 94436 5242

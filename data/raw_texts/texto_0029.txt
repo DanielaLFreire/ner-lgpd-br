@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Renan Nascimento
+CPF: 876.901.234-22
+RG: 527134600
+Data de nascimento: 12/07/2005
+Endereço: Largo Ramos, 95
+CEP: 50772-621
+Cidade: Camargo de Correia
+Email: da-conceicaootavio@example.net
+Telefone: +55 71 9182-1186
+Celular: +55 85 95449 2791

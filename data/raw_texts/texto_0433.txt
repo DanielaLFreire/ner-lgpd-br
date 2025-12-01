@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sra. Manuela Pinto
+CPF: 432.619.570-34
+RG: 206415837
+Data de nascimento: 06/04/1947
+Endereço: Vale de Andrade, 67
+CEP: 52098369
+Cidade: Sá das Flores
+Email: lorenzo63@example.com
+Telefone: (081) 5159-7302
+Celular: +55 (25) 94384-1841

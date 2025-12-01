@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Stephany Camargo
+CPF: 130.457.286-26
+RG: 21086347X
+Data de nascimento: 24/10/1957
+Endereço: Esplanada Nicolas Pinto, 55
+CEP: 03264-240
+Cidade: Peixoto de Silveira
+Email: tcasa-grande@example.org
+Telefone: 0800-010-7292
+Celular: +55 (61) 98148 1727

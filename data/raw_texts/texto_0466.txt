@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Kevin da Costa
+CPF: 407.958.261-76
+RG: 856341277
+Data de nascimento: 02/11/1956
+Endereço: Viaduto Lívia Cunha, 399
+CEP: 64453723
+Cidade: da Rocha
+Email: tmonteiro@example.com
+Telefone: (084) 8079-4773
+Celular: +55 (089) 96142 3433

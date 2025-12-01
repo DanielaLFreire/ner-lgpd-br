@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Alexia Costela
+CPF: 394.158.062-06
+RG: 123065872
+Data de nascimento: 04/05/1998
+Endereço: Chácara de da Cunha, 10
+CEP: 96063554
+Cidade: Cardoso do Galho
+Email: nfreitas@example.net
+Telefone: (041) 4693 4470
+Celular: +55 00 95795 3984

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Bryan Alves
+CPF: 975.812.604-02
+RG: 367452017
+Data de nascimento: 13/09/1952
+Endereço: Ladeira de Pinto, 5
+CEP: 33138096
+Cidade: Cunha de Castro
+Email: natalianovaes@example.org
+Telefone: +55 (041) 7725-1517
+Celular: +55 (061) 90856-0659

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Eduarda Cunha
+CPF: 286.507.194-49
+RG: 640721837
+Data de nascimento: 23/03/1950
+Endereço: Via Gabriela Câmara, 95
+CEP: 80595-640
+Cidade: Moraes da Mata
+Email: maria-laura47@example.com
+Telefone: (011) 6964 4310
+Celular: +55 55 9 3702 2337

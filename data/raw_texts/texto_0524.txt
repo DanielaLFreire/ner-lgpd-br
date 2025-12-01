@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sophie Novaes
+CPF: 706.481.952-01
+RG: 583460124
+Data de nascimento: 26/11/1950
+Endereço: Chácara Porto
+CEP: 89368-217
+Cidade: Costela
+Email: jose62@example.net
+Telefone: (041) 8839 6048
+Celular: +55 (84) 96968-2842

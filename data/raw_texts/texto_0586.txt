@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Kamilly Moura
+CPF: 631.458.279-28
+RG: 06541827X
+Data de nascimento: 16/03/1967
+Endereço: Via Azevedo, 169
+CEP: 52755280
+Cidade: Rezende
+Email: ymendes@example.org
+Telefone: +55 (071) 7244-5277
+Celular: +55 (10) 96247 1140

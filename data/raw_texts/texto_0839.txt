@@ -1,0 +1,4 @@
+Nome: Liz Silva
+CPF: 850.192.374-50
+Email: enricopereira@example.org
+Telefone: +55 (061) 9774-5232

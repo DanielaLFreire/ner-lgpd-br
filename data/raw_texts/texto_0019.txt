@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ísis Nascimento
+CPF: 684.731.029-40
+RG: 670543287
+Data de nascimento: 04/03/2006
+Endereço: Morro de Garcia, 9
+CEP: 15254-222
+Cidade: Albuquerque
+Email: nathanaparecida@example.net
+Telefone: +55 51 3580 7175
+Celular: +55 (094) 97111 6367

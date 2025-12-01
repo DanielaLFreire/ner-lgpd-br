@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Samuel Garcia
+CPF: 258.630.471-35
+RG: 351820747
+Data de nascimento: 17/11/1963
+Endereço: Vereda de Porto, 72
+CEP: 20336-088
+Cidade: Duarte de Montenegro
+Email: ipeixoto@example.net
+Telefone: +55 11 7164 2597
+Celular: +55 (55) 95490 7249

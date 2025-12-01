@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Emanuel Silva
+CPF: 719.350.824-50
+RG: 085321746
+Data de nascimento: 25/02/2000
+Endereço: Viaduto Nina Pinto
+CEP: 91752006
+Cidade: Aparecida do Campo
+Email: maya72@example.org
+Telefone: (084) 2093-3723
+Celular: +55 (20) 96146-3426

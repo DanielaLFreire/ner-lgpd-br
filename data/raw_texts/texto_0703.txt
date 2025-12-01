@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Antônio Freitas
+CPF: 821.674.503-62
+RG: 83710256X
+Data de nascimento: 09/09/1983
+Endereço: Estrada Pedro Henrique Azevedo, 65
+CEP: 88007380
+Cidade: Siqueira da Serra
+Email: barbosaraquel@example.com
+Telefone: +55 (084) 8315-5976
+Celular: +55 (55) 94843-3210

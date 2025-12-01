@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sra. Luiza Cavalcante
+CPF: 087.219.534-14
+RG: 615248378
+Data de nascimento: 22/10/2004
+Endereço: Via Cassiano, 90
+CEP: 88281191
+Cidade: Rodrigues
+Email: bentopacheco@example.net
+Telefone: +55 51 5934 7546
+Celular: +55 (33) 9 0400 5875

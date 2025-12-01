@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Cecília Dias
+CPF: 136.408.527-53
+RG: 270341651
+Data de nascimento: 11/10/1981
+Endereço: Colônia Clara Fogaça, 397
+CEP: 73687-988
+Cidade: Albuquerque de Goiás
+Email: mathiaspeixoto@example.com
+Telefone: 51 1423 1031
+Celular: +55 (24) 9 6015-4048

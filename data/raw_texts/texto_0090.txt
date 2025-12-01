@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Asafe Oliveira
+CPF: 893.270.541-05
+RG: 036472517
+Data de nascimento: 05/05/1988
+Endereço: Ladeira Vicente Pires, 92
+CEP: 03969-219
+Cidade: Pires
+Email: machadosabrina@example.com
+Telefone: +55 31 2158 0817
+Celular: +55 (83) 9 5008 6913

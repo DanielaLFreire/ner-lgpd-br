@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Augusto Vieira
+CPF: 928.374.105-60
+RG: 531628401
+Data de nascimento: 05/05/1962
+Endereço: Conjunto Raul Siqueira, 9
+CEP: 99140-813
+Cidade: Costela
+Email: maria-fernanda86@example.net
+Telefone: 84 3806-6419
+Celular: +55 10 96877 7078

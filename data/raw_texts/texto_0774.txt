@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Oliver Ribeiro
+CPF: 054.236.798-00
+RG: 815420365
+Data de nascimento: 13/11/1974
+Endereço: Distrito de Mendes, 38
+CEP: 58875112
+Cidade: Novaes
+Email: luiz-felipefogaca@example.com
+Telefone: +55 (021) 9117-4669
+Celular: +55 (22) 9 5462-4548

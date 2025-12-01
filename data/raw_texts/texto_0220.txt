@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Clara Siqueira
+CPF: 420.183.597-97
+RG: 078653411
+Data de nascimento: 12/02/1998
+Endereço: Favela Luiz Henrique Ferreira, 513
+CEP: 57342249
+Cidade: Mendonça
+Email: alexandreda-rocha@example.org
+Telefone: (061) 1163 9205
+Celular: +55 84 99914-8878

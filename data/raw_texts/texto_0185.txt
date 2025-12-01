@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Diogo Ramos
+CPF: 168.902.743-69
+RG: 567321046
+Data de nascimento: 13/02/1966
+Endereço: Recanto Silveira, 8
+CEP: 88759704
+Cidade: Guerra
+Email: xmacedo@example.com
+Telefone: (041) 2589-0567
+Celular: +55 34 97095 4802

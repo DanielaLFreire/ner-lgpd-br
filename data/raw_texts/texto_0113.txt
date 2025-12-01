@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Lívia Mendonça
+CPF: 178.329.405-14
+RG: 152704681
+Data de nascimento: 28/08/1985
+Endereço: Vila Laís Gonçalves, 55
+CEP: 19848-856
+Cidade: Siqueira
+Email: caldeiramariane@example.net
+Telefone: +55 (011) 4016 9920
+Celular: +55 02 9 9833-9336

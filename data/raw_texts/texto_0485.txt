@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Henry Novaes
+CPF: 031.284.967-22
+RG: 82637105X
+Data de nascimento: 29/10/1995
+Endereço: Ladeira de Fernandes, 841
+CEP: 11600-680
+Cidade: Sampaio
+Email: joao-vitoroliveira@example.com
+Telefone: +55 71 5907-7817
+Celular: +55 43 9 1145 2561

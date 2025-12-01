@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Matheus Rezende
+CPF: 520.413.768-80
+RG: 708436158
+Data de nascimento: 10/10/1974
+Endereço: Esplanada Ana Beatriz Leão, 9
+CEP: 44553-524
+Cidade: Monteiro
+Email: leandro19@example.org
+Telefone: +55 71 3949-5958
+Celular: +55 (20) 98657 6024

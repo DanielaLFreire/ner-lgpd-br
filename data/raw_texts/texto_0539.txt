@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Bianca Cassiano
+CPF: 175.468.903-57
+RG: 071268340
+Data de nascimento: 18/06/2003
+Endereço: Quadra de Lopes, 93
+CEP: 96263-863
+Cidade: Gomes de Machado
+Email: jesusleonardo@example.org
+Telefone: 11 0730-7140
+Celular: +55 (16) 9 3689 9089

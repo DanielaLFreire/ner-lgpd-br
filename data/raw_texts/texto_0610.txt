@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dr. Benjamin Fernandes
+CPF: 075.426.813-62
+RG: 380276148
+Data de nascimento: 03/12/1951
+Endereço: Parque Garcia
+CEP: 80288261
+Cidade: Ramos da Serra
+Email: macedocaua@example.net
+Telefone: 0500 923 6121
+Celular: +55 (050) 92119 5227

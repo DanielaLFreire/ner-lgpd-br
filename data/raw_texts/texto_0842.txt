@@ -1,0 +1,4 @@
+Nome: Lucas Pacheco
+CPF: 539.210.468-15
+Email: ocamara@example.com
+Telefone: +55 (061) 0338 5744

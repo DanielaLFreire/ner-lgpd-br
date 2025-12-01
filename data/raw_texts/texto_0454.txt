@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Letícia Brito
+CPF: 748.512.093-04
+RG: 532684102
+Data de nascimento: 03/09/1953
+Endereço: Área Nascimento, 85
+CEP: 61433226
+Cidade: Moura dos Dourados
+Email: csa@example.com
+Telefone: 0800 830 1570
+Celular: +55 (18) 9 6764-3666

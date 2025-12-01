@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Laura Gomes
+CPF: 824.913.705-14
+RG: 573810461
+Data de nascimento: 05/07/1964
+Endereço: Feira de Ribeiro, 70
+CEP: 08522-836
+Cidade: Sá
+Email: sousaana-julia@example.org
+Telefone: +55 41 4497-6259
+Celular: +55 (006) 99943-9974

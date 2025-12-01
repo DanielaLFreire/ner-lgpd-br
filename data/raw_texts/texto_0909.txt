@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ravi Gonçalves
+CPF: 831.562.709-03
+RG: 623748502
+Data de nascimento: 19/02/1969
+Endereço: Praça Correia
+CEP: 69195325
+Cidade: Abreu do Oeste
+Email: ajesus@example.com
+Telefone: +55 31 6594 8502
+Celular: +55 (013) 97188-6971

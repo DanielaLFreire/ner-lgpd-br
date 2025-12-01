@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Eduarda Duarte
+CPF: 618.293.507-30
+RG: 81072456X
+Data de nascimento: 12/11/1956
+Endereço: Campo Julia Peixoto, 31
+CEP: 14088-990
+Cidade: Ramos
+Email: sophiacirino@example.com
+Telefone: 0300 049 3743
+Celular: +55 06 95746 0994

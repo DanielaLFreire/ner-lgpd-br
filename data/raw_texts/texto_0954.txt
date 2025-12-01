@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Liz Mendes
+CPF: 196.753.084-00
+RG: 625048131
+Data de nascimento: 15/02/1978
+Endereço: Campo Santos, 41
+CEP: 19298-544
+Cidade: Sousa da Prata
+Email: lcunha@example.org
+Telefone: +55 (071) 1015-1990
+Celular: +55 (035) 96134 4248

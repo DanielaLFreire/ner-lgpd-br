@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: João Lucas Costa
+CPF: 520.396.841-15
+RG: 713624851
+Data de nascimento: 23/09/2007
+Endereço: Aeroporto Mirella Pires, 75
+CEP: 73797-369
+Cidade: Silveira de Goiás
+Email: leonardosampaio@example.net
+Telefone: 11 7195-6879
+Celular: +55 21 92145 5780

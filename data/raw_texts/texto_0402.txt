@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Elisa Sousa
+CPF: 024.591.863-98
+RG: 683045210
+Data de nascimento: 12/04/2006
+Endereço: Vale de Mendonça, 8
+CEP: 75318-095
+Cidade: Aparecida Paulista
+Email: aparecidajoao-guilherme@example.org
+Telefone: 41 4892-8135
+Celular: +55 42 90712-2855

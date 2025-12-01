@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Antônio Vargas
+CPF: 589.617.032-77
+RG: 324650814
+Data de nascimento: 22/03/2003
+Endereço: Via Mariana Lopes
+CEP: 19814-600
+Cidade: Campos de Rios
+Email: renanda-costa@example.net
+Telefone: (031) 9889 9841
+Celular: +55 (67) 95307 1636

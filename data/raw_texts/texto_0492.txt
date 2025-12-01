@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dr. Rodrigo Pacheco
+CPF: 876.251.403-26
+RG: 264035811
+Data de nascimento: 22/05/1955
+Endereço: Ladeira Macedo, 27
+CEP: 25032047
+Cidade: Cunha
+Email: benjamim51@example.org
+Telefone: (071) 4635-7777
+Celular: +55 (37) 99971-5594

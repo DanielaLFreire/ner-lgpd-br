@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Sophia Ferreira
+CPF: 746.931.580-20
+RG: 051382477
+Data de nascimento: 29/07/1953
+Endereço: Trevo Fogaça, 58
+CEP: 64140851
+Cidade: Casa Grande de da Paz
+Email: ovieira@example.net
+Telefone: +55 84 6068 1164
+Celular: +55 07 97156-4447

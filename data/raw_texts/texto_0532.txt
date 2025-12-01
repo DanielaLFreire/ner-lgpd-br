@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Emanuella Nascimento
+CPF: 761.589.034-93
+RG: 705461233
+Data de nascimento: 20/06/1970
+Endereço: Lago Luiz Gustavo Teixeira, 30
+CEP: 27639-589
+Cidade: Pimenta de Marques
+Email: jcasa-grande@example.com
+Telefone: 0900 938 8173
+Celular: +55 (60) 9 1551 0505

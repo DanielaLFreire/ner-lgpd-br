@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Esther da Cruz
+CPF: 354.127.098-50
+RG: 876340254
+Data de nascimento: 02/10/1962
+Endereço: Recanto Cavalcante, 467
+CEP: 52900896
+Cidade: Macedo Grande
+Email: ana-luiza75@example.com
+Telefone: 84 5783-7612
+Celular: +55 19 9 8456-7569

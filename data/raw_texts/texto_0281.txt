@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Vinícius Alves
+CPF: 214.673.895-28
+RG: 365174828
+Data de nascimento: 30/09/1994
+Endereço: Passarela Davi Moraes, 625
+CEP: 20415002
+Cidade: Guerra do Sul
+Email: opereira@example.net
+Telefone: +55 (051) 3666-0826
+Celular: +55 32 96672 2817

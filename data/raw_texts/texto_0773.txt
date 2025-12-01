@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Otávio Rodrigues
+CPF: 594.083.176-10
+RG: 137465208
+Data de nascimento: 03/07/1967
+Endereço: Largo Ana Beatriz Nogueira, 23
+CEP: 53807138
+Cidade: Câmara
+Email: nunesryan@example.org
+Telefone: 41 5652-7867
+Celular: +55 (72) 9 1733-1238

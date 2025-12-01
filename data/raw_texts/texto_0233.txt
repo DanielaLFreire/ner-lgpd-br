@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Melina Marques
+CPF: 841.529.073-04
+RG: 62318574X
+Data de nascimento: 11/12/1990
+Endereço: Praça de Pimenta, 45
+CEP: 24706455
+Cidade: Jesus de Almeida
+Email: da-rosapedro-lucas@example.com
+Telefone: +55 31 9805-4331
+Celular: +55 59 9 7957-2569

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Bruno Novaes
+CPF: 693.045.871-66
+RG: 785164236
+Data de nascimento: 13/11/1950
+Endereço: Residencial Dias, 18
+CEP: 22474-261
+Cidade: Almeida
+Email: ulima@example.org
+Telefone: (011) 6869-9394
+Celular: +55 (040) 97093 8543

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Apollo Pastor
+CPF: 743.569.102-06
+RG: 025846711
+Data de nascimento: 14/06/1973
+Endereço: Recanto Lunna Rios, 6
+CEP: 98618769
+Cidade: Barros de Minas
+Email: miguel35@example.net
+Telefone: 81 5195 7034
+Celular: +55 00 90820 0745

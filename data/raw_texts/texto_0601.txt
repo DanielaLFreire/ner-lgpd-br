@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Natália Barros
+CPF: 701.384.652-07
+RG: 067138548
+Data de nascimento: 03/07/2001
+Endereço: Praia Enzo Gabriel Araújo, 473
+CEP: 85109-105
+Cidade: Moura do Campo
+Email: felipe22@example.org
+Telefone: 84 8307-3247
+Celular: +55 (88) 9 9139-2467

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Miguel Barbosa
+CPF: 097.468.235-74
+RG: 48360527X
+Data de nascimento: 31/01/1946
+Endereço: Alameda de Teixeira, 966
+CEP: 82985-651
+Cidade: Campos Paulista
+Email: carvalhocaio@example.com
+Telefone: (081) 7510 9118
+Celular: +55 (99) 97390 8601

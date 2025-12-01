@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Vitor Nascimento
+CPF: 708.345.129-04
+RG: 703264515
+Data de nascimento: 26/03/1986
+Endereço: Jardim Gonçalves, 16
+CEP: 43151-806
+Cidade: Costela Verde
+Email: mouraian@example.org
+Telefone: +55 (011) 6231-3932
+Celular: +55 (006) 93721 4335

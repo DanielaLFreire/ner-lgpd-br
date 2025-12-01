@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Bárbara Costela
+CPF: 345.028.697-83
+RG: 24567018X
+Data de nascimento: 12/01/1988
+Endereço: Avenida Alice Silveira, 3
+CEP: 51686-921
+Cidade: Silva
+Email: bernardosampaio@example.org
+Telefone: +55 (051) 4170 0777
+Celular: +55 (052) 98182-5184

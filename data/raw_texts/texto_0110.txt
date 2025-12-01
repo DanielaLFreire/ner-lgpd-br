@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Francisco Castro
+CPF: 076.821.534-07
+RG: 867451038
+Data de nascimento: 16/01/1966
+Endereço: Largo da Luz, 58
+CEP: 49915-856
+Cidade: Oliveira Paulista
+Email: qpimenta@example.org
+Telefone: 61 6975-3362
+Celular: +55 70 95882-3282

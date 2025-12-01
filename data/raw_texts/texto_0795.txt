@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Eduarda Castro
+CPF: 371.904.562-52
+RG: 832406752
+Data de nascimento: 05/03/1949
+Endereço: Esplanada Agatha da Luz
+CEP: 58437431
+Cidade: Cardoso
+Email: isabella55@example.org
+Telefone: +55 71 2095 1399
+Celular: +55 17 9 6933 3386

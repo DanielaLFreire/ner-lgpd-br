@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Bella Pacheco
+CPF: 536.217.480-08
+RG: 041725839
+Data de nascimento: 02/12/1963
+Endereço: Viela Fogaça
+CEP: 44701-789
+Cidade: da Mata do Norte
+Email: renan01@example.net
+Telefone: 31 6391 8160
+Celular: +55 30 98082 0989

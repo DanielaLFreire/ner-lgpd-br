@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Joaquim Borges
+CPF: 874.920.315-05
+RG: 167543027
+Data de nascimento: 07/01/1996
+Endereço: Lago Alana Correia, 70
+CEP: 17872-497
+Cidade: Moraes do Oeste
+Email: orezende@example.com
+Telefone: (011) 9555-5319
+Celular: +55 (19) 9 4157-4070

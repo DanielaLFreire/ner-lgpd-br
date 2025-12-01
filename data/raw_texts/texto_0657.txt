@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Heloisa Oliveira
+CPF: 074.632.519-34
+RG: 43601872X
+Data de nascimento: 01/08/1977
+Endereço: Estrada Macedo, 6
+CEP: 73780-038
+Cidade: Machado
+Email: fogacajulia@example.net
+Telefone: 0800-675-4258
+Celular: +55 32 96721-5791

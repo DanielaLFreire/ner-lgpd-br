@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Lorenzo Cardoso
+CPF: 289.401.365-51
+RG: 648513270
+Data de nascimento: 04/11/1949
+Endereço: Conjunto Sampaio
+CEP: 25033387
+Cidade: Nogueira
+Email: gabrielaborges@example.org
+Telefone: (031) 6071-5743
+Celular: +55 (069) 98645-4068

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Carolina Aragão
+CPF: 037.856.491-93
+RG: 751024685
+Data de nascimento: 11/07/1984
+Endereço: Conjunto de Ribeiro, 336
+CEP: 29690364
+Cidade: da Rosa
+Email: zribeiro@example.org
+Telefone: +55 (011) 6238-4676
+Celular: +55 (027) 93167 8994

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Helena Garcia
+CPF: 401.739.268-78
+RG: 386257413
+Data de nascimento: 16/09/1974
+Endereço: Feira de Gomes, 898
+CEP: 19941805
+Cidade: Casa Grande Paulista
+Email: luiz-gustavopastor@example.net
+Telefone: 0800-165-9605
+Celular: +55 (070) 92582 7087

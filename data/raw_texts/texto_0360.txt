@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Manuela Silva
+CPF: 978.360.214-40
+RG: 672481030
+Data de nascimento: 20/05/1993
+Endereço: Pátio Moura
+CEP: 16167-122
+Cidade: Fernandes
+Email: vitor-hugoleao@example.com
+Telefone: +55 51 9454 9197
+Celular: +55 (094) 97653-0736

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Lívia Teixeira
+CPF: 049.713.658-93
+RG: 76450812X
+Data de nascimento: 18/05/1947
+Endereço: Travessa de Costela
+CEP: 60958139
+Cidade: Ribeiro
+Email: sarahrios@example.net
+Telefone: 84 0246 9789
+Celular: +55 (81) 9 5427-8069

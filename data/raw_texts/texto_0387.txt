@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Cauê Leão
+CPF: 753.918.062-59
+RG: 706123852
+Data de nascimento: 13/09/1996
+Endereço: Praia Vasconcelos, 2
+CEP: 74588972
+Cidade: Melo da Prata
+Email: fogacaester@example.com
+Telefone: (011) 2285-5030
+Celular: +55 63 97629-5673

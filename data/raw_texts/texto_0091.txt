@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sophia Souza
+CPF: 675.049.238-00
+RG: 62531704X
+Data de nascimento: 01/04/1987
+Endereço: Travessa Abreu
+CEP: 28804-498
+Cidade: Ramos de Rios
+Email: joaquimfonseca@example.com
+Telefone: (084) 7616 8745
+Celular: +55 65 97636-3378

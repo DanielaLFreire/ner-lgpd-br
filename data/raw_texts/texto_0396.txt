@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Nathan Ferreira
+CPF: 370.419.625-80
+RG: 052847366
+Data de nascimento: 11/03/1993
+Endereço: Viaduto Yuri Pimenta, 61
+CEP: 16841416
+Cidade: Fernandes
+Email: caldeiranatalia@example.org
+Telefone: 0500 910 7223
+Celular: +55 (51) 94468 6594

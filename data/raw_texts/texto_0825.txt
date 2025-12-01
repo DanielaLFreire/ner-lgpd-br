@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Eduardo Mendonça
+CPF: 863.109.524-98
+RG: 083214562
+Data de nascimento: 12/12/1981
+Endereço: Jardim Cavalcante, 43
+CEP: 90653583
+Cidade: Freitas das Flores
+Email: luiza41@example.com
+Telefone: 0900-886-8921
+Celular: +55 (50) 9 5042-1280

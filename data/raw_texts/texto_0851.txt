@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Henry Cavalcante
+CPF: 841.239.605-70
+RG: 318546279
+Data de nascimento: 02/06/1999
+Endereço: Núcleo Dom Sampaio, 41
+CEP: 03542913
+Cidade: Brito de Oliveira
+Email: asaferodrigues@example.net
+Telefone: +55 61 0468 3254
+Celular: +55 (40) 9 4843 9464

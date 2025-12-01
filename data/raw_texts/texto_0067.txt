@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Guilherme Pereira
+CPF: 260.148.397-04
+RG: 621704532
+Data de nascimento: 27/08/1951
+Endereço: Campo de Melo, 25
+CEP: 85577-218
+Cidade: Melo Alegre
+Email: sgarcia@example.net
+Telefone: 0300-477-0466
+Celular: +55 (65) 95585 7639

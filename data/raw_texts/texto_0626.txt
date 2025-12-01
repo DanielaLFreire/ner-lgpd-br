@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Diogo Freitas
+CPF: 954.762.103-34
+RG: 746183252
+Data de nascimento: 12/03/1996
+Endereço: Aeroporto Almeida, 657
+CEP: 95155732
+Cidade: Martins
+Email: ravi68@example.net
+Telefone: +55 (084) 5793-5568
+Celular: +55 (025) 97959 4705

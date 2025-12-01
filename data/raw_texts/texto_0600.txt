@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Josué Pires
+CPF: 418.029.735-32
+RG: 150874236
+Data de nascimento: 25/08/1986
+Endereço: Ladeira Almeida, 5
+CEP: 31042504
+Cidade: Nogueira do Campo
+Email: benjaminmelo@example.org
+Telefone: 0800-529-5221
+Celular: +55 (38) 9 9471 5934

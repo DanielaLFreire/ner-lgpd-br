@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sr. Rafael Sousa
+CPF: 287.903.654-29
+RG: 516724800
+Data de nascimento: 25/05/2005
+Endereço: Praça Rafael Sampaio, 64
+CEP: 03642892
+Cidade: Fonseca do Amparo
+Email: luanandrade@example.net
+Telefone: 21 7350-8057
+Celular: +55 (65) 97010 0044

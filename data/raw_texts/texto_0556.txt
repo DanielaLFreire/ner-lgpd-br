@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Luísa Sales
+CPF: 841.756.029-76
+RG: 318264705
+Data de nascimento: 01/04/1982
+Endereço: Loteamento Sofia Viana, 92
+CEP: 07934006
+Cidade: Costela
+Email: tpimenta@example.com
+Telefone: +55 41 1424-1604
+Celular: +55 63 9 4543 9003

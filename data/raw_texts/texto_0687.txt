@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Bruno Martins
+CPF: 274.569.083-38
+RG: 135604874
+Data de nascimento: 04/02/1989
+Endereço: Vila Cauê Camargo, 7
+CEP: 95359-232
+Cidade: Casa Grande de Aragão
+Email: raelda-rocha@example.com
+Telefone: +55 61 2148 1714
+Celular: +55 (085) 98299-8955

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Eloá Sales
+CPF: 154.890.273-04
+RG: 143826050
+Data de nascimento: 29/10/1985
+Endereço: Lagoa Peixoto, 99
+CEP: 98650-720
+Cidade: das Neves da Mata
+Email: gustavoleao@example.org
+Telefone: (011) 1076 3053
+Celular: +55 17 90249-6442

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Mathias Casa Grande
+CPF: 642.957.830-56
+RG: 081475238
+Data de nascimento: 18/11/1951
+Endereço: Estrada de Ribeiro, 78
+CEP: 24578-263
+Cidade: Nogueira
+Email: luan62@example.org
+Telefone: +55 (051) 0264 2346
+Celular: +55 (58) 9 0733-3341

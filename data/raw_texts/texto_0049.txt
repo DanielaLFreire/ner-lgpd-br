@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Clara Cassiano
+CPF: 328.516.074-80
+RG: 786203547
+Data de nascimento: 19/10/2004
+Endereço: Trevo Erick Barros
+CEP: 94329-557
+Cidade: Machado de Cassiano
+Email: giovannabarros@example.org
+Telefone: (031) 8192 1048
+Celular: +55 (050) 90472 8641

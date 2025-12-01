@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Srta. Ana Liz Araújo
+CPF: 310.752.694-07
+RG: 187504325
+Data de nascimento: 01/05/2003
+Endereço: Viela de da Luz, 752
+CEP: 93298104
+Cidade: Vieira das Flores
+Email: gaelcardoso@example.com
+Telefone: 0900-028-7782
+Celular: +55 (41) 95113-6960

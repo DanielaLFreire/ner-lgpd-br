@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Anthony Gabriel Montenegro
+CPF: 739.026.415-25
+RG: 138720642
+Data de nascimento: 24/03/1990
+Endereço: Área Mirella Jesus, 74
+CEP: 48984050
+Cidade: Ribeiro
+Email: sophie49@example.org
+Telefone: 0300-801-0083
+Celular: +55 09 95770 8498

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Diego da Mata
+CPF: 251.409.763-07
+RG: 041527380
+Data de nascimento: 09/02/1949
+Endereço: Estrada Larissa Moura
+CEP: 01583-698
+Cidade: Leão do Amparo
+Email: evelyn93@example.org
+Telefone: 11 2241-6030
+Celular: +55 (07) 9 6475-7162

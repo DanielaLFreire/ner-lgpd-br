@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Arthur Gabriel Fernandes
+CPF: 316.782.490-50
+RG: 236854173
+Data de nascimento: 27/08/1985
+Endereço: Pátio de Santos
+CEP: 35185564
+Cidade: Azevedo
+Email: carvalhoisaac@example.com
+Telefone: +55 11 0642 1317
+Celular: +55 34 91026-0726

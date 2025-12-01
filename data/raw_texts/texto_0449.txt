@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Luiza Barbosa
+CPF: 394.017.685-01
+RG: 07461258X
+Data de nascimento: 13/10/1961
+Endereço: Viaduto Gabriela da Cunha, 95
+CEP: 46090001
+Cidade: Santos
+Email: maria-florlopes@example.com
+Telefone: +55 (061) 1832-4643
+Celular: +55 (97) 9 7690 0647

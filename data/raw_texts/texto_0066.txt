@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Arthur Gabriel Peixoto
+CPF: 269.318.507-68
+RG: 182563741
+Data de nascimento: 04/11/1993
+Endereço: Passarela Lopes, 7
+CEP: 10642366
+Cidade: Mendes
+Email: vsampaio@example.com
+Telefone: 71 7907-3746
+Celular: +55 77 9 3445 3791

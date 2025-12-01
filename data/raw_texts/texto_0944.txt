@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Liz Carvalho
+CPF: 708.164.529-11
+RG: 126834702
+Data de nascimento: 17/02/1947
+Endereço: Rua Albuquerque, 9
+CEP: 50912-618
+Cidade: da Mota do Oeste
+Email: leojesus@example.org
+Telefone: +55 61 2946 1449
+Celular: +55 (07) 96356-4092

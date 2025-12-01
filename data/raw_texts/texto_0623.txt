@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Isaque da Rocha
+CPF: 548.120.379-05
+RG: 73061248X
+Data de nascimento: 18/04/1959
+Endereço: Praia Montenegro, 55
+CEP: 37900726
+Cidade: Rocha dos Dourados
+Email: casa-grandemaysa@example.org
+Telefone: +55 (011) 9885-1434
+Celular: +55 (78) 95818-0543

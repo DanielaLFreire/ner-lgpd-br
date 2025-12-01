@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Lorena Pastor
+CPF: 850.943.162-06
+RG: 836752417
+Data de nascimento: 11/10/2000
+Endereço: Distrito Pinto, 81
+CEP: 11032350
+Cidade: Cirino
+Email: cassianotheodoro@example.org
+Telefone: 0500-645-6018
+Celular: +55 (036) 91085-2014

@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Murilo Carvalho
+CPF: 048.539.167-84
+RG: 406357821
+Data de nascimento: 31/05/1990
+Endereço: Vereda Mateus Vieira
+CEP: 90116756
+Cidade: Silveira de Silveira
+Email: maria-luisa91@example.net
+Telefone: 51 4296 4549
+Celular: +55 88 9 6128-1800

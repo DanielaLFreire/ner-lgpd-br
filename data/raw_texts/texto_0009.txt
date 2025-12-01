@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Raquel Marques
+CPF: 625.984.173-64
+RG: 136587045
+Data de nascimento: 15/02/2003
+Endereço: Estação de Montenegro, 6
+CEP: 06945259
+Cidade: da Paz
+Email: wazevedo@example.org
+Telefone: +55 (084) 3330 5498
+Celular: +55 (58) 9 6509 4524

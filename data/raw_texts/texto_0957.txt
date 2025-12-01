@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maitê Moreira
+CPF: 937.481.560-57
+RG: 126435789
+Data de nascimento: 05/07/1995
+Endereço: Parque de Dias
+CEP: 80851-563
+Cidade: Silveira
+Email: britomelina@example.com
+Telefone: 21 1646-2227
+Celular: +55 (06) 96234-7152

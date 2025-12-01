@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Sofia Porto
+CPF: 819.254.703-50
+RG: 456801273
+Data de nascimento: 25/03/1983
+Endereço: Aeroporto Siqueira, 38
+CEP: 79375991
+Cidade: Garcia das Flores
+Email: emilly33@example.org
+Telefone: (061) 5317-5655
+Celular: +55 (69) 92999-9785

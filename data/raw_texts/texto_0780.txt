@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luigi Marques
+CPF: 082.645.739-83
+RG: 135864203
+Data de nascimento: 30/04/1993
+Endereço: Campo Cunha, 80
+CEP: 17022655
+Cidade: Aragão da Mata
+Email: lucasmoreira@example.org
+Telefone: +55 (081) 5805-0890
+Celular: +55 24 9 0739 2466

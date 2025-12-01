@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Brenda Sales
+CPF: 617.208.534-44
+RG: 764501823
+Data de nascimento: 08/10/1955
+Endereço: Travessa Isaque Caldeira, 8
+CEP: 52916053
+Cidade: Mendonça
+Email: freitasjoao-miguel@example.org
+Telefone: 21 8602 6790
+Celular: +55 (51) 9 7102 8490

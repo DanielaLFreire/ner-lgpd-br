@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Carolina Fogaça
+CPF: 108.594.673-84
+RG: 568120437
+Data de nascimento: 04/10/1957
+Endereço: Vale Danilo Costa, 17
+CEP: 26460-073
+Cidade: Sales
+Email: nramos@example.com
+Telefone: +55 84 3169-5030
+Celular: +55 71 90892 1440

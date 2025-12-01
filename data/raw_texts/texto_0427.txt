@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Luiz Henrique Pacheco
+CPF: 018.279.364-87
+RG: 756321402
+Data de nascimento: 01/10/1987
+Endereço: Favela Antony Borges, 708
+CEP: 33488393
+Cidade: da Costa Verde
+Email: ana78@example.net
+Telefone: +55 11 0900 1502
+Celular: +55 (01) 91286 6481

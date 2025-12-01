@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Vitor Gabriel Silveira
+CPF: 546.092.871-02
+RG: 314207569
+Data de nascimento: 24/06/1945
+Endereço: Ladeira Teixeira, 631
+CEP: 78709-158
+Cidade: Porto do Galho
+Email: mateus72@example.net
+Telefone: +55 11 0199-2744
+Celular: +55 (74) 9 9075 0456

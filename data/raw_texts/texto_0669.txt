@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Dra. Manuella Abreu
+CPF: 640.138.795-57
+RG: 617428037
+Data de nascimento: 28/03/1973
+Endereço: Viela de da Conceição, 21
+CEP: 91754-497
+Cidade: Dias Paulista
+Email: cunhabenicio@example.org
+Telefone: +55 (041) 4784-2371
+Celular: +55 (57) 94654-4135

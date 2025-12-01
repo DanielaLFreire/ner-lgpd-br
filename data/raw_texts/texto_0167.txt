@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: João Vitor Silva
+CPF: 149.085.673-01
+RG: 012845735
+Data de nascimento: 10/11/1982
+Endereço: Praia da Mata
+CEP: 63921-482
+Cidade: Andrade
+Email: silveiradom@example.net
+Telefone: +55 41 6182-9234
+Celular: +55 (72) 98380 6284

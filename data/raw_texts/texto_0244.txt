@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Ana Clara Farias
+CPF: 730.156.942-43
+RG: 618453271
+Data de nascimento: 21/01/1978
+Endereço: Praia de Souza, 9
+CEP: 08168-063
+Cidade: Martins
+Email: mendesmarcos-vinicius@example.net
+Telefone: 84 0698 5313
+Celular: +55 (076) 95503 9825

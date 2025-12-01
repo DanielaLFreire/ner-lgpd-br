@@ -1,0 +1,4 @@
+Nome: André Campos
+CPF: 295.378.041-60
+Email: lucca72@example.net
+Telefone: +55 51 7752 8412

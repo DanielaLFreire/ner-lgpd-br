@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Isaque Cardoso
+CPF: 095.823.164-89
+RG: 831076252
+Data de nascimento: 28/06/1947
+Endereço: Viaduto de Vasconcelos
+CEP: 08611-742
+Cidade: da Mota
+Email: castromelina@example.com
+Telefone: +55 (061) 6500 5712
+Celular: +55 54 9 3753-4195

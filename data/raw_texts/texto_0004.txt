@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Mathias Camargo
+CPF: 275.138.046-80
+RG: 284175365
+Data de nascimento: 22/01/1990
+Endereço: Ladeira de Santos, 7
+CEP: 89819301
+Cidade: Albuquerque
+Email: fariasmarcelo@example.com
+Telefone: 11 4165-3822
+Celular: +55 64 91432-9768

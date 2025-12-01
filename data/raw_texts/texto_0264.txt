@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Gabriela Dias
+CPF: 468.203.951-24
+RG: 863421507
+Data de nascimento: 12/09/1999
+Endereço: Rua Cunha, 364
+CEP: 09497-220
+Cidade: Ferreira
+Email: beatriz83@example.org
+Telefone: (051) 8219 1287
+Celular: +55 (62) 9 9715-9370

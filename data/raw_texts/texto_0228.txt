@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Maria Helena Moura
+CPF: 143.679.258-46
+RG: 168034256
+Data de nascimento: 20/10/1996
+Endereço: Estrada Gabriela Pastor, 1
+CEP: 63736-730
+Cidade: Nunes Grande
+Email: ucampos@example.org
+Telefone: +55 (021) 9297-1035
+Celular: +55 70 9 8038 1745

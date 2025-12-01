@@ -1,0 +1,12 @@
+FICHA CADASTRAL
+
+Nome completo: Clara Ribeiro
+CPF: 370.489.265-38
+RG: 513674081
+Data de nascimento: 04/01/1973
+Endereço: Favela Souza, 53
+CEP: 69492-094
+Cidade: da Costa
+Email: nascimentonicole@example.net
+Telefone: 0800 562 7794
+Celular: +55 (48) 97592 1285
